@@ -11,7 +11,7 @@ def reclassPistols(labels_dir, old_class=0, new_class=4):
     skipped = 0
 
     for filename in os.listdir(labels_dir):
-        if not filename.endswith('#####'):
+        if not filename.endswith('.txt'):
             continue
 
         filepath = os.path.join(labels_dir, filename)

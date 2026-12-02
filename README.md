@@ -17,10 +17,14 @@ Anti-Poaching Response Companion System (A-PRCS) is an AI powered environmental 
 Current Stage: Early Dev Meerkat that can ID pistols and African Wildlife
 
 
+Branches:
+* Trunk is the v0 prototype, a rough model that can detect pistols and African wildlife
+* Rebuild is a ground up reimagining of v0, using the foundational experience gained by the development of the prototype to produce a well rounded build from the beginning
+
 
 Future Stages:
 
-* Add drones, people, rifle to Meerkat application
+* Add people, rifle to Meerkat application
 * Improve risk score logging
 * Ivor
 * Initial Comms 
@@ -32,11 +36,6 @@ Future Stages:
 Datasets Cited:
 
 People Dataset
-
-\-
-
-
-Drone Dataset
 
 \-
 
